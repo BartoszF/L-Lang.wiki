@@ -1,14 +1,14 @@
-#### Strings
+## Strings
 
 Text wrapped by quotes is treated as string, f.e. `"THIS IS STRING"`
 
-#### Numbers
+## Numbers
 
 L operates on double-precision numbers, there are no "integers" per se.
 
 Every number will be, well, a number, f.e. `1`, `42` or `3.14`.
 
-#### Variables
+## Variables
 
 Variables holds some values, to be later user or modified.
 Variables looks like this:
@@ -31,7 +31,7 @@ var number = 12.34
 val youCantChangeMe = ";_;"
 ```
 
-#### Functions
+## Functions
 
 Functions are defined like so:
 ```
@@ -53,6 +53,8 @@ fun doSomethingFun(text) {
 }
 ```
 
+### Passing functions to functions
+
 You can pass functions to other functions as well:
 
 ```
@@ -67,7 +69,48 @@ fun returnNumberPlusOne(number) {
 print(executeFunction(returnNumberPlusOne))
 ```
 
-#### Classes
+### Currying
+
+```
+fun curry(f) {
+    fun f1(a) {
+      fun f2(b) {
+        return f(a, b)
+      }
+
+      return f2
+    }
+
+    return f1
+}
+
+fun sum(a, b) {
+    return a + b
+}
+
+var curried = curry(sum)
+print(curried(2)(3))
+```
+
+### Lambda functions
+
+You can create anonymous functions (let's see on example above, we will only change curry function)
+```
+fun curryLambda(f) {
+    return fun (a) {
+      return fun (b) {
+        return f(a, b)
+      }
+    }
+}
+```
+
+You can also pass lambdas as function arguments
+```
+someFunction(fun(a) { return a + 1 })
+```
+
+## Classes
 
 ```
 class Test {
