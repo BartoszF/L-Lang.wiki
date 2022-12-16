@@ -1,1 +1,1 @@
-llang script.l
+`llang script.l`
