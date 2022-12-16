@@ -8,6 +8,10 @@ L operates on double-precision numbers, there are no "integers" per se.
 
 Every number will be, well, a number, f.e. `1`, `42` or `3.14`.
 
+## Booleans
+
+True or false - `true`, `false`
+
 ## Variables
 
 Variables holds some values, to be later user or modified.
@@ -30,6 +34,24 @@ var text = "test"
 var number = 12.34
 val youCantChangeMe = ";_;"
 ```
+
+### Variable operations
+
+Of course, you can re-assign variables `text = "other text"`.
+
+But you can also
+
+#### Increment
+`number++`
+
+#### Decrement
+`number--`
+
+#### Plus assign
+`number += 5`
+
+#### Minus assign
+`number -= 2`
 
 ## Functions
 
