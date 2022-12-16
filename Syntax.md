@@ -64,7 +64,7 @@ fun returnNumberPlusOne(number) {
   return number + 1
 }
 
-print(executeFunction(f))
+print(executeFunction(returnNumberPlusOne))
 ```
 
 #### Classes
