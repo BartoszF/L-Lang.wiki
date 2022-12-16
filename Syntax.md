@@ -53,5 +53,37 @@ fun doSomethingFun(text) {
 }
 ```
 
+You can pass functions to other functions as well:
+
+```
+fun executeFunction(f) {
+  return f(1)
+}
+
+fun returnNumberPlusOne(number) {
+  return number + 1
+}
+
+print(executeFunction(f))
+```
+
 #### Classes
+
+```
+class Test {
+  init(a, b) {
+    this.a = a
+    this.b = b
+  }
+
+  fun add() {
+    return this.a + this.b
+  }
+}
+
+val test = Test(1,2)
+print(test.add())
+```
+
+
 
