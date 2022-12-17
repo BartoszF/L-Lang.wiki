@@ -18,7 +18,12 @@ L has standard set of boolean operators:
 - `and`
 - `or`
 - not - `!`
-- equals - `==`
+- less - `<`
+- greater - `>`
+- equal - `==`
+- not equal - `!=`
+- less or equal - `<=`
+- greater or equal - `>=`
 
 Examples:
 
@@ -29,6 +34,10 @@ var willBeFalse = true and false
 var check = willBeTrue and !willBeFalse // true
 var nope = willBeTrue == willBeFalse // false
 ```
+
+## Nil
+
+`nil` - nothing, empty value
 
 ## Variables
 
@@ -87,6 +96,54 @@ if(a == b) {
 ```
 
 In if statement, you can use anything from boolean algebra.
+
+## Loops
+
+### While
+
+```
+while(condition) {
+  codeBlock
+}
+```
+
+This loop will repeat execution of codeBlock, while condition is true.
+For example:
+
+```
+var i = 0
+while(i < 5) {
+  print("WORKING!")
+  i++
+}
+```
+
+### For
+
+```
+for(initializer;terminationCheck;step) {
+  codeBlock
+}
+```
+
+For loop is just shorthand for `while` loop. 
+
+```
+var initializer
+
+while(terminationCheck) {
+  codeBlock
+  step
+}
+```
+
+If we try to rewrite above while loop to for loop, it will look like this:
+
+```
+for(var i = 0; i < 5; i++) {
+  print("WORKING!")
+}
+```
 
 ## Functions
 
