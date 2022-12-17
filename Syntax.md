@@ -39,6 +39,10 @@ var nope = willBeTrue == willBeFalse // false
 
 `nil` - nothing, empty value
 
+```
+var nothing = nil
+```
+
 ## Variables
 
 Variables holds some values, to be later user or modified.
