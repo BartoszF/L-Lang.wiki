@@ -18,6 +18,7 @@ L has standard set of boolean operators:
 - `and`
 - `or`
 - not - `!`
+- equals - `==`
 
 Examples:
 
@@ -26,6 +27,7 @@ var willBeTrue = true or false
 var willBeFalse = true and false
 
 var check = willBeTrue and !willBeFalse // true
+var nope = willBeTrue == willBeFalse // false
 ```
 
 ## Variables
@@ -68,6 +70,23 @@ But you can also
 
 #### Minus assign
 `number -= 2`
+
+## Conditionals
+
+You can branch your code based on conditions using `if` statement.
+
+```
+var a = 12
+var b = 13
+
+if(a == b) {
+  print("equal")
+} else {
+  print("not equal")
+}
+```
+
+In if statement, you can use anything from boolean algebra.
 
 ## Functions
 
