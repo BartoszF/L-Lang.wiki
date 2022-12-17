@@ -12,6 +12,22 @@ Every number will be, well, a number, f.e. `1`, `42` or `3.14`.
 
 True or false - `true`, `false`
 
+### Boolean algebra
+
+L has standard set of boolean operators:
+- `and`
+- `or`
+- not - `!`
+
+Examples:
+
+```
+var willBeTrue = true or false
+var willBeFalse = true and false
+
+var check = willBeTrue and !willBeFalse // true
+```
+
 ## Variables
 
 Variables holds some values, to be later user or modified.
